@@ -63,7 +63,7 @@ jobs:
           cp /w/xdesk/linux/apt/xdesk-archive.asc /usr/share/keyrings/xdesk-archive.asc
           printf "Types: deb\nURIs: file:/w/site\nSuites: resolute\nComponents: main\nSigned-By: /usr/share/keyrings/xdesk-archive.asc\n" \
             > /etc/apt/sources.list.d/xdesk-test.sources
-          # Ubuntu's archive stays enabled: xdesk-core depends on Ubuntu packages (pipewire, ...) as on a phone
+          # The Ubuntu archive stays enabled: xdesk-core depends on Ubuntu packages, as on a phone
           apt-get update 2>&1 | tee /tmp/u
           ! grep -q "^[EW]:" /tmp/u
           apt-cache policy xdesk-core
