@@ -1,0 +1,27 @@
+Architectures: arm64 all
+Codename: resolute
+Components: main
+Date: Wed, 16 Dec 2026 07:15:14 +0000
+Label: XDesk
+Origin: XDesk
+Suite: resolute
+MD5Sum:
+ d41d8cd98f00b204e9800998ecf8427e                0 main/binary-all/Packages
+ bbf406632e7d68036077cf09a1ec1810               29 main/binary-all/Packages.gz
+ c751e8184e71aef8914cd2d71eb885be             6655 main/binary-arm64/Packages
+ 8e9cf65a12f467451e76d0aa9faae505             2751 main/binary-arm64/Packages.gz
+SHA1:
+ da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/binary-all/Packages
+ 9b506ffd3841e71f5af33bf48cb7ac85ce87b4e2               29 main/binary-all/Packages.gz
+ 75052f0e95c21b957b52a5017ba8824443be2395             6655 main/binary-arm64/Packages
+ 94988f3a4075d0e24bcd7d2d796db94f2b2bd56f             2751 main/binary-arm64/Packages.gz
+SHA256:
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/binary-all/Packages
+ e47203f57fe1e02ffd0ca6c60dcd76e87971c974377c1289479c0c5b73f6d41f               29 main/binary-all/Packages.gz
+ 423d217d28fce7eff46176b2ec2735999939492629a79e3aa39f529ea1dae18f             6655 main/binary-arm64/Packages
+ 5202262a2a704a56e491a19ecdd059b6530985c40f544a95570acdbccc3d2d66             2751 main/binary-arm64/Packages.gz
+SHA512:
+ cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 main/binary-all/Packages
+ 769519d5236dbf99d56ec0d15ebbdf466efd17f6029383e90c9e3699752da5db39ed155cf0cca45c76f255a9dc57e386670f6a3d62bfeb3b121c1a8493019457               29 main/binary-all/Packages.gz
+ 6672bc5489e1636fd56fb84db7a6ed2bbdd1981eaef331f64438c3cc516444152a595986fa6efadff8e38fd7e1b7dc8d67f249ca70cb2b8c550068d7fe159c1b             6655 main/binary-arm64/Packages
+ b45bddd02bd33290b0ef7b48f7efb0b4568a5118aa600948bbd9c7924b39d842530835c03d016772005c8836cf4d337568f28ad7edcd911e15cf0dfc6badb1b8             2751 main/binary-arm64/Packages.gz
